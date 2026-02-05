@@ -1,0 +1,30 @@
+{
+  "name": "multiplayer-web-game",
+  "version": "1.0.0",
+  "description": "A multiplayer web game hosted on GitHub Pages",
+  "homepage": "https://username.github.io/multiplayer-web-game/",
+  "main": "src/game.js",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "echo 'Build process not configured yet'",
+    "deploy": "gh-pages -d dist",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "game",
+    "web",
+    "multiplayer",
+    "canvas",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "gh-pages": "^5.0.0",
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  }
+}
